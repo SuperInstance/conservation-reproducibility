@@ -67,3 +67,5 @@ reproducibility/
 ## License
 
 Research reproducibility package. See parent repository for license.
+
+Part of the [SuperInstance OpenConstruct](https://github.com/SuperInstance/OpenConstruct) ecosystem.
